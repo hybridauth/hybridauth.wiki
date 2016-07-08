@@ -1,1 +1,1 @@
-Welcome to the hybridauth wiki!
+Welcome to the hybridauth wiki!  View the documentation for this project here [https://hybridauth.github.io/hybridauth/](https://hybridauth.github.io/hybridauth/).
